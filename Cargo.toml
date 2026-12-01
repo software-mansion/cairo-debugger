@@ -10,7 +10,7 @@ cairo-lang-casm = "2.22.0-rc.0"
 cairo-lang-sierra = "2.22.0-rc.0"
 cairo-lang-sierra-to-casm = "2.22.0-rc.0"
 cairo-lang-sierra-type-size = "2.22.0-rc.0"
-cairo-vm = { version = "3.2.0", features = ["test_utils"] }
+cairo-vm = { version = "4.0.0", features = ["test_utils"] }
 dap = { git = "https://github.com/software-mansion-labs/dap-rs", rev = "27542c413184732cd8cb5632c8349d605ed4fe04" }
 indexmap = "2.14"
 scarb-metadata = "1"
